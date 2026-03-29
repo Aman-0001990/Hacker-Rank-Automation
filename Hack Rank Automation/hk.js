@@ -6,7 +6,7 @@ const codeObj = require('./codes');
 const loginLink = 'https://www.hackerrank.com/auth/login';
 
 const email = 'v83390732@gmail.com';
-const password = 'asdfghjklmnbvcxz';
+const password = 'hesiuhusehkuhesegkuhsughkvjhuh';
 
 let browserOpen = pippeteer.launch({
     headless: false,
